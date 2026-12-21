@@ -1,0 +1,10 @@
+name: ara3269
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Woodcarving Quote Builder — builds an honest woodcarving quote from materials, bench time and margin (ARA 3269, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3269:
+    main: src/main.cr
